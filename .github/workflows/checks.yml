@@ -1,0 +1,20 @@
+name: Plugin checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Ensure PHP CLI and ZipArchive are available
+        run: |
+          if ! php -r 'exit(class_exists("ZipArchive") ? 0 : 1);'; then
+            sudo apt-get update
+            sudo apt-get install -y php-cli php-zip
+          fi
+      - name: Run offline fixtures and inspect the installable archive
+        run: python3 tools/build.py
