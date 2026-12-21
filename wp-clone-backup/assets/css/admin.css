@@ -1,0 +1,57 @@
+.wpcb-wrap h1 .dashicons { font-size: 30px; height: 30px; width: 30px; vertical-align: middle; }
+
+.wpcb-tab-content { margin-top: 16px; }
+
+.wpcb-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	padding: 16px 20px;
+	margin: 0 0 20px;
+	max-width: 980px;
+	box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+.wpcb-card h2 { margin-top: 4px; }
+.wpcb-card h2 .dashicons { vertical-align: middle; opacity: .6; }
+
+.wpcb-components { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 12px 0; }
+.wpcb-check { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
+
+.wpcb-howto ol { margin-left: 18px; line-height: 1.7; }
+
+/* Progress */
+.wpcb-progress { max-width: 980px; margin: 0 0 16px; }
+.wpcb-bar-outer {
+	background: #e2e4e7;
+	border-radius: 10px;
+	height: 20px;
+	overflow: hidden;
+}
+.wpcb-bar-inner {
+	background: #2271b1;
+	height: 100%;
+	width: 0;
+	transition: width .3s ease;
+}
+.wpcb-progress.wpcb-has-error .wpcb-bar-inner { background: #d63638; }
+.wpcb-progress-msg { font-weight: 600; margin: 8px 2px; }
+.wpcb-progress.wpcb-has-error .wpcb-progress-msg { color: #d63638; }
+
+.wpcb-log-wrap { max-width: 980px; }
+.wpcb-log {
+	background: #1d2327;
+	color: #c3f0c8;
+	padding: 10px 12px;
+	border-radius: 4px;
+	max-height: 240px;
+	overflow: auto;
+	font-size: 12px;
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.wpcb-result { max-width: 980px; padding: 12px 16px !important; }
+.wpcb-link-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+
+.wpcb-backups code, .wpcb-src { word-break: break-all; }
+.wpcb-warn { max-width: 980px; }
